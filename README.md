@@ -4,6 +4,8 @@ Simple Dungeon Keeper clone, written in C++ using SFML.
 
 ![SimpleKeeper v0.9](Screenshots/SimpleKeeper_0_9.png)
 
+See the [requirements](docs/requirements.md).
+
 ## Credits
 
  * Overworld sprites by [Zephiel87](http://www.spriters-resource.com/submitter/Zephiel87)
